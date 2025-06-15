@@ -29,8 +29,8 @@
         placeHolder2: GOOGLE_SHEET_COLUMN_INDEX_1
     },
     targetColumn: statusColumnIndex, // The column index that triggers the strategy (1-based)
-    sheetId: PropertiesService.getScriptProperties().getProperty('SHEET_ID'), // The ID of the Google Sheet
-    sheetName: PropertiesService.getScriptProperties().getProperty('SHEET_NAME') // The name of the Google Sheet
+    sheetId: "YOUR_GOOGLE_SHEET_ID",
+    sheetName: "YOUR_GOOGLE_SHEET_TAB_NAME"
 }
 ```
 ### Explanation
