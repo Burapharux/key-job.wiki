@@ -1,0 +1,1 @@
+The structure of the code is as the following UML class diagram
